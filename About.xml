@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+	<name>Shuttle Loader Designator Gizmo</name>
+	<packageId>KyungMyung.ShuttleLoaderDesignatorGizmo</packageId>
+	<author>KyungMyung</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>
+		Adds a Gizmo to player shuttles. Click it, then click items in the world to queue hauling into that shuttle. Uses vanilla HaulToTransporter when available.
+	</description>
+</ModMetaData>
